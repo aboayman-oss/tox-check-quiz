@@ -247,20 +247,14 @@
    * Screens
    * ------------------------------------------------------------------ */
   function renderIntro() {
-    const teaser = productImg(PRODUCTS.bleach);
     return show(`
       <section class="view intro" aria-labelledby="intro-title">
         <div class="hero">
           <div class="hazard" aria-hidden="true"></div>
-          <p class="hero-kicker">Toxic Truth Campaign</p>
+          <img class="hero-logo" src="images/brand/toxic-truth-logo.webp" width="518" height="517" fetchpriority="high"
+            alt="Toxic Truth: الحقيقة اللي محدش بيقولهالك. Badr University in Cairo, Faculty of Pharmacy, Department of Pharmacology &amp; Toxicology">
+          <p class="hero-kicker">Tox Check Quiz</p>
           <h1 class="hero-title" id="intro-title" tabindex="-1" data-focus>Safe or <span>Toxic?</span></h1>
-          <p class="hero-sub">Tox Check Quiz</p>
-          <div class="hero-mix" aria-hidden="true">
-            <div class="hero-tile">${teaser.html}</div>
-            <span class="hero-plus">+</span>
-            <div class="hero-tile hero-tile--q">?</div>
-            <p class="hero-tag">Mix it?<b>Think twice.</b></p>
-          </div>
         </div>
         <p class="lead">Some everyday cleaning combos are harmless. Others release <strong>toxic gas in seconds</strong>. Can you tell which is which?</p>
         <ul class="stats">
@@ -338,7 +332,7 @@
     const q = QUESTIONS[state.order[state.i]];
     const correct = choice === q.answer;
     state.answers.push({ q, choice, correct });
-    if (navigator.vibrate) navigator.vibrate(correct ? 12 : [18, 50, 18]);
+    if (navigator.vibrate && navigator.userActivation?.hasBeenActive !== false) navigator.vibrate(correct ? 12 : [18, 50, 18]);
 
     const zone = $('.answer-zone', main);
     const choices = $('.choices', zone);

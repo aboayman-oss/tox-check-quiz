@@ -25,8 +25,10 @@ Plain static HTML, CSS and JS with no framework and no dependencies, so it loads
 
 ```
 public/
-  index.html, styles.css, app.js, favicon.svg
+  index.html, styles.css, app.js
+  favicon.png, apple-touch-icon.png   ← diamond icon from the campaign logo
   images/
+    brand/                ← Toxic Truth logo (landing screen, link previews) + header mark
     illustrations/*.svg   ← custom product illustrations (always available)
     *.jpg|png|webp        ← optional product photos (see below)
 scripts/build-image-manifest.mjs
