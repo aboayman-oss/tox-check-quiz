@@ -260,7 +260,6 @@
         <ul class="stats">
           <li><b>08</b><span>Common mixes</span></li>
           <li><b>60s</b><span>To finish</span></li>
-          <li><b>0</b><span>Sign-ups</span></li>
         </ul>
         <button class="btn btn-cta" type="button" data-action="start">Start the quiz ${ICON.arrow}</button>
       </section>`, 'intro');

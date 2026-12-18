@@ -181,7 +181,7 @@ sup { top: -.5em; }
 .lead strong { color: var(--ink); }
 .stats {
   list-style: none; padding: 0; margin: 20px 0 24px;
-  display: grid; grid-template-columns: repeat(3, 1fr);
+  display: grid; grid-template-columns: repeat(2, 1fr);
   border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
 }
 .stats li { padding: 14px 4px; }
