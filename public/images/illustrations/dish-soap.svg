@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140">
+  <ellipse cx="60" cy="133" rx="30" ry="4" fill="#0F172A" opacity=".08"/>
+  <!-- flip cap -->
+  <rect x="56" y="16" width="8" height="8" rx="2.5" fill="#E2E8F0"/>
+  <path d="M49 33 V27 Q49 22 54 22 H66 Q71 22 71 27 V33 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="45" y="31" width="30" height="13" rx="3.5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <!-- curved body -->
+  <path d="M45 43 H75 C84 49 88 59 88 71 C88 83 80 88 80 98 C80 108 88 112 88 122 Q88 131 78 131 H42 Q32 131 32 122 C32 112 40 108 40 98 C40 88 32 83 32 71 C32 59 36 49 45 43 Z" fill="#16A34A"/>
+  <path d="M76 50 C83 56 84 64 84 71 C84 82 76 88 76 98 C76 108 84 113 84 122 Q84 127 79 128 C86 126 88 122 88 120 C88 112 80 108 80 98 C80 88 88 83 88 71 C88 61 85 54 78 47 Z" fill="#15803D"/>
+  <path d="M38 64 C37 72 40 80 43 86" stroke="#4ADE80" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M40 112 C38 116 38 120 39 124" stroke="#4ADE80" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <!-- bubbles -->
+  <circle cx="68" cy="58" r="3.2" fill="#BBF7D0" opacity=".85"/>
+  <circle cx="74" cy="66" r="2" fill="#BBF7D0" opacity=".85"/>
+  <circle cx="63" cy="66" r="1.6" fill="#BBF7D0" opacity=".85"/>
+  <!-- label -->
+  <rect x="43" y="85" width="34" height="27" rx="9" fill="#FFFFFF"/>
+  <text x="60" y="97" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="800" fill="#15803D">DISH</text>
+  <text x="60" y="107" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="800" fill="#15803D">SOAP</text>
+</svg>

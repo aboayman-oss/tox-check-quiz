@@ -1,0 +1,6 @@
+.vercel
+node_modules
+.DS_Store
+Thumbs.db
+# generated at deploy time by scripts/build-image-manifest.mjs
+public/images/manifest.json

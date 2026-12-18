@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140">
+  <defs>
+    <clipPath id="b"><path d="M52 48 H68 V54 C70 58 82 60 82 70 V90 C82 97 77 99 77 104 V122 Q77 131 68 131 H52 Q43 131 43 122 V104 C43 99 38 97 38 90 V70 C38 60 50 58 52 54 Z"/></clipPath>
+  </defs>
+  <ellipse cx="60" cy="133" rx="26" ry="4" fill="#0F172A" opacity=".08"/>
+  <!-- trigger sprayer -->
+  <path d="M44 29 Q39 37 41 47 L47 47 Q46 38 50 32 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" stroke-linejoin="round"/>
+  <rect x="31" y="19" width="22" height="10" rx="2.5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="27" y="20.5" width="5" height="7" rx="1.5" fill="#0EA5E9"/>
+  <path d="M50 42 V24 Q50 17 57 17 H73 Q80 17 80 24 V30 Q80 35 75 37 L71 42 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" stroke-linejoin="round"/>
+  <rect x="47" y="41" width="26" height="9" rx="2.5" fill="#0284C7"/>
+  <!-- clear bottle, blue liquid -->
+  <path d="M52 48 H68 V54 C70 58 82 60 82 70 V90 C82 97 77 99 77 104 V122 Q77 131 68 131 H52 Q43 131 43 122 V104 C43 99 38 97 38 90 V70 C38 60 50 58 52 54 Z" fill="#F8FAFC"/>
+  <g clip-path="url(#b)">
+    <rect x="30" y="64" width="60" height="72" fill="#38BDF8"/>
+    <rect x="72" y="64" width="12" height="72" fill="#0EA5E9"/>
+    <path d="M30 64 H90" stroke="#7DD3FC" stroke-width="2"/>
+    <path d="M60 50 V128" stroke="#0284C7" stroke-width="1.4" opacity=".5"/>
+  </g>
+  <path d="M52 48 H68 V54 C70 58 82 60 82 70 V90 C82 97 77 99 77 104 V122 Q77 131 68 131 H52 Q43 131 43 122 V104 C43 99 38 97 38 90 V70 C38 60 50 58 52 54 Z" fill="none" stroke="#94A3B8" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M43 70 V88" stroke="#E0F2FE" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- label -->
+  <rect x="45" y="74" width="30" height="26" rx="4" fill="#FFFFFF"/>
+  <path d="M66 77.5 l1.2 2.8 2.8 1.2 -2.8 1.2 -1.2 2.8 -1.2 -2.8 -2.8 -1.2 2.8 -1.2 Z" fill="#38BDF8"/>
+  <text x="60" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="800" fill="#0369A1">GLASS</text>
+</svg>

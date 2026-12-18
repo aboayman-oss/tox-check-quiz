@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140">
+  <ellipse cx="60" cy="133" rx="38" ry="4" fill="#0F172A" opacity=".08"/>
+  <!-- cap -->
+  <rect x="35" y="19" width="24" height="14" rx="3.5" fill="#1D4ED8"/>
+  <path d="M40 21v10M44 21v10M48 21v10M52 21v10M56 21v10" stroke="#1E40AF" stroke-width="1.4"/>
+  <!-- jug with handle (evenodd hole) -->
+  <path fill-rule="evenodd" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round"
+    d="M36 131 Q22 131 22 119 V68 C22 57 28 51 37 47 V33 H57 V39 H86 Q98 39 98 51 V119 Q98 131 86 131 Z
+       M64 47 H83 Q88 47 88 52 V58 Q88 65 81 65 H68 Q62 65 62 58 V49 Q62 47 64 47 Z"/>
+  <!-- right-side shading -->
+  <path d="M91 72 V119 Q91 125 85 125 H84 Q90 122 90 115 V72 Z" fill="#E2E8F0"/>
+  <path d="M28 74 V118" stroke="#F1F5F9" stroke-width="4" stroke-linecap="round"/>
+  <!-- label -->
+  <rect x="30" y="74" width="60" height="44" rx="7" fill="#1D4ED8"/>
+  <rect x="30" y="108" width="60" height="4" fill="#DC2626"/>
+  <path d="M60 80 C57 84 55.5 86.5 55.5 88.6 a4.5 4.5 0 0 0 9 0 C64.5 86.5 63 84 60 80 Z" fill="#FFFFFF"/>
+  <text x="60" y="104" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="800" letter-spacing=".6" fill="#FFFFFF">BLEACH</text>
+</svg>

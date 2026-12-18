@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140">
+  <defs>
+    <clipPath id="b"><path d="M52 30 H68 V44 C68 50 82 54 82 66 V121 Q82 131 72 131 H48 Q38 131 38 121 V66 C38 54 52 50 52 44 Z"/></clipPath>
+  </defs>
+  <ellipse cx="60" cy="133" rx="28" ry="4" fill="#0F172A" opacity=".08"/>
+  <!-- cap -->
+  <rect x="49" y="18" width="22" height="13" rx="3.5" fill="#DC2626"/>
+  <path d="M53 20v9M57 20v9M61 20v9M65 20v9" stroke="#B91C1C" stroke-width="1.3"/>
+  <!-- clear bottle + liquid -->
+  <path d="M52 30 H68 V44 C68 50 82 54 82 66 V121 Q82 131 72 131 H48 Q38 131 38 121 V66 C38 54 52 50 52 44 Z" fill="#F8FAFC"/>
+  <g clip-path="url(#b)">
+    <rect x="30" y="56" width="60" height="80" fill="#E0F2FE" opacity=".75"/>
+    <path d="M30 56 H90" stroke="#BAE6FD" stroke-width="2"/>
+    <rect x="73" y="40" width="9" height="96" fill="#E2E8F0" opacity=".6"/>
+  </g>
+  <path d="M52 30 H68 V44 C68 50 82 54 82 66 V121 Q82 131 72 131 H48 Q38 131 38 121 V66 C38 54 52 50 52 44 Z" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M43 66 V120" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- label -->
+  <rect x="40" y="78" width="40" height="36" rx="4" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="40" y="78" width="40" height="9" fill="#DC2626"/>
+  <text x="60" y="100" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.6" font-weight="800" letter-spacing=".2" fill="#B91C1C">VINEGAR</text>
+  <text x="60" y="109" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="700" fill="#64748B">WHITE 5%</text>
+</svg>
